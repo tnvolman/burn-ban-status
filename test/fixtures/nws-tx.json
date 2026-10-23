@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:test.1",
+      "properties": {
+        "id": "urn:oid:test.1",
+        "event": "Red Flag Warning",
+        "severity": "Severe",
+        "headline": "Red Flag Warning for West Texas",
+        "areaDesc": "Reeves; Ward",
+        "onset": "2026-10-22T12:00:00-05:00",
+        "expires": "2026-10-22T20:00:00-05:00",
+        "senderName": "NWS Midland/Odessa TX"
+      }
+    }
+  ]
+}

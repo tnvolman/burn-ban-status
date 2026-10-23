@@ -1,0 +1,13 @@
+{
+  "objectIdFieldName": "CountyID",
+  "features": [
+    {
+      "attributes": {
+        "County": "Travis",
+        "FIPS": "453       ",
+        "BurnBan": "Yes",
+        "StartDate": 1786428000000
+      }
+    }
+  ]
+}

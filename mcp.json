@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "burn-ban-status": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${CURSOR_PLUGIN_ROOT}/server/index.js"]
+    }
+  }
+}

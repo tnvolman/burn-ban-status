@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "attributes": {
+        "County": "Travis",
+        "FIPS": "48453",
+        "BurnBan": "Yes",
+        "StartDate": 1786428000000
+      }
+    },
+    {
+      "attributes": {
+        "County": "Williamson",
+        "FIPS": "48491",
+        "BurnBan": "No",
+        "StartDate": null
+      }
+    }
+  ]
+}

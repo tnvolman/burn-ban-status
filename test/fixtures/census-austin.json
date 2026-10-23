@@ -1,0 +1,21 @@
+{
+  "result": {
+    "addressMatches": [
+      {
+        "matchedAddress": "1000 CONGRESS AVE, AUSTIN, TX, 78701",
+        "coordinates": { "x": -97.74, "y": 30.27 },
+        "geographies": {
+          "Counties": [
+            {
+              "GEOID": "48453",
+              "NAME": "Travis County",
+              "BASENAME": "Travis",
+              "STATE": "48",
+              "COUNTY": "453"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
