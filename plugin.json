@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "County burn ban status (Texas) plus nationwide NWS fire-weather alerts.",
   "author": {
-    "name": "burn-ban-status"
+    "name": "Michael McClanahan (@tnvolman)"
   },
   "license": "MIT",
   "keywords": ["burn-ban", "wildfire", "mcp", "texas", "nws"],
